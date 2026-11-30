@@ -1,4 +1,4 @@
-
+#pragma once
 
 class Tile {
 private:
@@ -11,5 +11,3 @@ public:
     void setValue(int value);
     bool isEmpty() const;
 };
-
-#endif
