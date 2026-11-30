@@ -1,7 +1,7 @@
 #pragma once
 class Score {
 private:
-    int value_score_;
+    int current_score_;
     int best_score_;
 public:
     Score();
