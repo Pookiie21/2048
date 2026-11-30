@@ -6,7 +6,6 @@ private:
 
 public:
     Tile();
-
     int getValue() const;
     void setValue(int value);
     bool isEmpty() const;
