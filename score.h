@@ -7,9 +7,8 @@ private:
 public:
     Score();
 
-    int getValue() const;
-    void setValue(int value);  
-    void displayScore() const;
+    int getCurrent() const;
+    int getBest() const;
+    void reset();            
+    void add(int points);     
 };
-
-
