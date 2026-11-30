@@ -14,4 +14,5 @@ void Tile::setValue(int value) {
 
 bool Tile::isEmpty() const {
     return value_ == 0;
+
 }
